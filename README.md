@@ -1,0 +1,1 @@
+# KGMA---spravka
